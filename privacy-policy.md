@@ -1,5 +1,5 @@
 ---
-title: Sugargoo Spreadsheet Budget Privacy Policy
+title: Privacy Policy | Sugargoo Spreadsheet Budget
 description: Privacy Policy for the independent Sugargoo Spreadsheet budget directory.
 ---
 
